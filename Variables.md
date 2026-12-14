@@ -11,6 +11,7 @@ Here are the basic types:
 ```cpp
 int // Stores a whole number
 float // Stores a decimal
+double // A more precise decimal
 bool // Stores a boolean (true/false)
 char // Stores a single character 
 ```
@@ -52,3 +53,22 @@ Common conventions include:
 You can choose whatever style you want, but there's a few you shouldn't choose because they could lead to bugs/undefined behavior, or are just bad:
 * Using names that are unclear to people reading you code 
 * Leading underscores + first letter capital are reserved for the compiler/language in many contexts
+
+## Practice
+
+Look at this line of code:
+```cpp
+int x = 10;
+float y = 3.5;
+```
+Then think about these questions:
+* What is the difference between the x and y variable?
+* What are the values of both variables?
+
+<details>
+<summary>Click to reveal answers</summary>
+
+- **Difference:** `x` is an `int` (whole numbers), and `y` is a `float` (decimal numbers). Bonus catch: `3.5` without `f` is a `double` converted to `float`.
+- **Values:** `x` is `10`, and `y` is `3.5`.
+
+</details>
