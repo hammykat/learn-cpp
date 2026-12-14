@@ -38,7 +38,7 @@ For example, the default value of each type:
 * int -> 0
 * float -> 0.0f ('f' is put after decimal values)
 * bool -> false
-* char -> "\0" (null character)
+* char -> '\0' (null character)
 
 ## Naming Conventions
 
